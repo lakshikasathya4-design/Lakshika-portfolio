@@ -12,7 +12,10 @@ function App() {
     <BrowserRouter>
       <nav className="navbar">
         <h2 className="logo">Lakshika.</h2>
-
+{/* <dialog id="myDialog">
+  <p>Welcome to my portfolio website! Explore my work and skills.</p>
+  <button onClick={() => document.getElementById('myDialog').close()}>Close</button>
+</dialog> */}
         <ul className="nav-links">
           <li><Link to="/home">Home</Link></li>
           <li><Link to="/about">About</Link></li>
