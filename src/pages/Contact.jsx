@@ -24,6 +24,8 @@ function Contact() {
           </a>
         </p>
       </div>
+      <strong>Email:</strong>{" "}
+      <a href="mailto:lakshikasathya4@gmail.com">lakshikasathya4@gmail.com</a>
     </section>
   );
 }
